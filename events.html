@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <meta name="robots" content="noindex, nofollow">
 <script src="auth.js"></script>
-<title>Events &middot; Africa Policy Accelerator</title>
+<title>APA Sessions &middot; Africa Policy Accelerator</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,700;9..144,900&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
@@ -177,6 +177,35 @@
   .btn-primary { background: var(--accent); color: white; }
   .btn-primary:hover { background: var(--accent-dark); }
 
+
+  /* ARCHIVE STYLES */
+  .current-year { max-width: 1100px; margin: 24px auto 0; padding: 0 32px; }
+  .current-year-card { background: var(--ink); color: var(--paper); border-radius: 20px; padding: 32px 40px; }
+  .current-year-tag { font-family: var(--mono); font-size: 11px; letter-spacing: 0.22em; text-transform: uppercase; color: var(--accent); font-weight: 500; margin-bottom: 10px; }
+  .current-year-card h2 { font-family: 'Fraunces', serif; font-weight: 900; font-size: clamp(26px, 3vw, 34px); margin: 0 0 8px; line-height: 1.1; color: var(--paper); }
+  .current-year-card p { color: rgba(251,248,243,0.75); font-size: 15px; margin: 0; max-width: 600px; line-height: 1.5; }
+
+  .archive { max-width: 1100px; margin: 48px auto 0; padding: 0 32px 60px; }
+  .archive-head { margin-bottom: 24px; padding-bottom: 16px; border-bottom: 1px solid var(--border); }
+  .archive-head h2 { font-family: 'Fraunces', serif; font-weight: 900; font-size: clamp(22px, 2.4vw, 28px); margin: 0; }
+  .archive-year { border-bottom: 1px solid var(--border); padding: 0; }
+  .archive-year > summary { list-style: none; cursor: pointer; padding: 18px 0; display: flex; align-items: center; justify-content: space-between; gap: 20px; font-family: 'Fraunces', serif; font-weight: 900; font-size: clamp(18px, 2vw, 22px); color: var(--ink); }
+  .archive-year > summary::-webkit-details-marker { display: none; }
+  .archive-year > summary::after { content: '+'; font-family: 'Inter', sans-serif; font-size: 22px; color: var(--accent); transition: transform 0.2s; }
+  .archive-year[open] > summary::after { transform: rotate(45deg); }
+  .archive-year .year-meta { font-family: var(--mono); font-size: 11px; color: var(--muted); letter-spacing: 0.14em; text-transform: uppercase; font-weight: 500; margin-left: auto; margin-right: 16px; }
+  .archive-sessions { padding: 0 0 20px; display: flex; flex-direction: column; gap: 2px; }
+  .archive-session { display: grid; grid-template-columns: 140px 1fr auto; gap: 20px; align-items: baseline; padding: 10px 0; border-top: 1px solid rgba(10,31,61,0.06); }
+  .archive-session-date { font-family: var(--mono); font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); font-weight: 500; }
+  .archive-session-title { font-size: 14px; color: var(--ink); line-height: 1.4; }
+  .archive-session-badge { font-size: 10px; letter-spacing: 0.1em; text-transform: uppercase; background: var(--ochre); color: var(--ink); padding: 3px 8px; border-radius: 4px; font-weight: 600; font-family: var(--mono); white-space: nowrap; }
+  .archive-placeholder { padding: 16px 0; font-size: 14px; color: var(--muted); font-style: italic; }
+  @media (max-width: 700px) {
+    .current-year, .archive { padding-left: 20px; padding-right: 20px; }
+    .current-year-card { padding: 24px 24px; }
+    .archive-session { grid-template-columns: 1fr; gap: 6px; }
+  }
+
 </style>
 </head>
 <body>
@@ -197,7 +226,7 @@
       <a href="index.html#about">About</a>
       <a href="board.html">Leadership Council</a>
       <a href="alumni.html">Alumni</a>
-      <a href="events.html" class="active">Events</a>
+      <a href="events.html" class="active">Sessions</a>
       <a href="news.html">News</a>
       <a href="insights.html">Insights</a>
       <a href="index.html#contact">Contact Us</a>
@@ -207,235 +236,105 @@
 </header>
 
 <section class="page-hero">
-  <div class="crumb">Convenings &middot; 2025&ndash;2026</div>
-  <h1>The APA year, <em>session by session</em>.</h1>
-  <p>Each year the APA cohort meets monthly for member-led sessions on the policy questions shaping U.S.&ndash;Africa engagement. Here's how the 2025&ndash;2026 program year unfolded.</p>
+  <div class="crumb">Convenings</div>
+  <h1>APA Sessions.</h1>
+  <p>APA cohorts meet monthly for off-the-record sessions on U.S.&ndash;Africa policy. The current program year runs below; past years are archived.</p>
 </section>
 
-<nav class="month-nav" aria-label="Sessions">
-  <div class="month-nav-inner">
-    <span class="month-nav-label">Jump to</span>
-    <a href="#may26-amb" class="special">Finale</a>
-    <a href="#may26">May 2026</a>
-    <a href="#apr26">Apr 2026</a>
-    <a href="#mar26-mixer" class="special">Alumni Networking Event</a>
-    <a href="#mar26">Mar 2026</a>
-    <a href="#feb26">Feb 2026</a>
-    <a href="#jan26">Jan 2026</a>
-    <a href="#dec25">Dec 2025</a>
-    <a href="#nov25">Nov 2025</a>
-    <a href="#sep25">Sep 2025</a>
+<section class="current-year">
+  <div class="current-year-card">
+    <div class="current-year-tag">2026&ndash;27 Program Year</div>
+    <h2>Coming soon.</h2>
+    <p>Programming for the 2026&ndash;27 cohort will be announced as it is scheduled. Check back for updates, or email <a href="mailto:info@africapolicyaccelerator.org" style="color:var(--paper);text-decoration:underline;">info@africapolicyaccelerator.org</a> to join the mailing list.</p>
   </div>
-</nav>
+</section>
 
-<section class="sessions">
+<section class="archive">
+  <div class="archive-head">
+    <h2>Past Sessions</h2>
+  </div>
 
-  <!-- MAY 2026 FINALE (Ambassador) -->
-  <article class="session" id="may26-amb">
-    <div class="session-img">
-      <img src="events-photos/may-2026-amb.jpg" alt="APA final session with Ambassador Mukantabana" />
-      <div class="session-badge">Program finale</div>
-    </div>
-    <div class="session-content">
-      <div class="session-date">May 2026</div>
-      <h2>U.S.&ndash;Africa diplomatic relations, featuring Rwandan Ambassador Mathilde Mukantabana.</h2>
-      <p>For the final session of the program year, the APA was honored to host Her Excellency Mathilde Mukantabana, Ambassador of the Republic of Rwanda to the United States, for a wide-ranging conversation on U.S.&ndash;Rwanda relations and development across the continent.</p>
-      <div class="session-meta">
-        <div class="meta-row">
-          <div class="meta-label">Featured</div>
-          <div class="meta-value">Amb. Mathilde Mukantabana <span class="role">&mdash; Ambassador of the Republic of Rwanda to the U.S.</span></div>
-        </div>
+  <details class="archive-year" open>
+    <summary>
+      2025&ndash;26 Program Year
+      <span class="year-meta">10 sessions</span>
+    </summary>
+    <div class="archive-sessions">
+      <div class="archive-session">
+        <div class="archive-session-date">May 2026</div>
+        <div class="archive-session-title">U.S.&ndash;Africa diplomatic relations, featuring Rwandan Ambassador Mathilde Mukantabana.</div>
+        <div class="archive-session-badge">Program finale</div>
+      </div>
+      <div class="archive-session">
+        <div class="archive-session-date">May 2026</div>
+        <div class="archive-session-title">Private sector engagement in Africa.</div>
+        <div></div>
+      </div>
+      <div class="archive-session">
+        <div class="archive-session-date">Apr 2026</div>
+        <div class="archive-session-title">Writing about Africa: the op-ed pitch.</div>
+        <div class="archive-session-badge">First pitch competition</div>
+      </div>
+      <div class="archive-session">
+        <div class="archive-session-date">Mar 11, 2026</div>
+        <div class="archive-session-title">The 2nd annual APA Alumni Networking Event.</div>
+        <div class="archive-session-badge">Annual alumni event</div>
+      </div>
+      <div class="archive-session">
+        <div class="archive-session-date">Mar 2026</div>
+        <div class="archive-session-title">Financing energy infrastructure in Africa.</div>
+        <div></div>
+      </div>
+      <div class="archive-session">
+        <div class="archive-session-date">Feb 2026</div>
+        <div class="archive-session-title">Urban planning and development in African cities.</div>
+        <div></div>
+      </div>
+      <div class="archive-session">
+        <div class="archive-session-date">Jan 2026</div>
+        <div class="archive-session-title">U.S. intelligence and military policy in Africa.</div>
+        <div></div>
+      </div>
+      <div class="archive-session">
+        <div class="archive-session-date">Dec 2025</div>
+        <div class="archive-session-title">Democratic elections in sub-Saharan Africa.</div>
+        <div></div>
+      </div>
+      <div class="archive-session">
+        <div class="archive-session-date">Nov 2025</div>
+        <div class="archive-session-title">The future of U.S. global health policy.</div>
+        <div class="archive-session-badge">First member-led session</div>
+      </div>
+      <div class="archive-session">
+        <div class="archive-session-date">Sep 2025</div>
+        <div class="archive-session-title">Welcome to the 2025&ndash;26 cohort.</div>
+        <div class="archive-session-badge">Cohort kickoff</div>
       </div>
     </div>
-  </article>
+  </details>
 
-  <!-- MAY 2026 PRIVATE SECTOR -->
-  <article class="session reverse" id="may26">
-    <div class="session-img">
-      <img src="events-photos/may-2026.jpg" alt="May 2026 APA session on private sector engagement" />
-    </div>
-    <div class="session-content">
-      <div class="session-date">May 2026</div>
-      <h2>Private sector engagement in Africa.</h2>
-      <p>A conversation with two senior global-policy leaders on private-sector engagement in Africa, the business case for sustained corporate presence on the continent, and lessons from their career journeys for emerging policy professionals.</p>
-      <div class="session-meta">
-        <div class="meta-row">
-          <div class="meta-label">Featured</div>
-          <div class="meta-value">Nicole Issac <span class="role">&mdash; Vice President, Global Public Policy, Cisco</span><br>Jeff Krilla <span class="role">&mdash; Vice President, Global Public Policy and Government Affairs, Kosmos Energy</span></div>
-        </div>
-      </div>
-    </div>
-  </article>
+<details class="archive-year">
+    <summary>
+      2022&ndash;23 Program Year
+      <span class="year-meta">Details coming soon</span>
+    </summary>
+    <div class="archive-placeholder">Session details to be added.</div>
+  </details>
 
-  <!-- APRIL 2026 -->
-  <article class="session" id="apr26">
-    <div class="session-img">
-      <img src="events-photos/apr-2026.jpg" alt="April 2026 APA op-ed pitch session" />
-      <div class="session-badge">First pitch competition</div>
-    </div>
-    <div class="session-content">
-      <div class="session-date">April 2026</div>
-      <h2>Writing about Africa: the op-ed pitch.</h2>
-      <p>A skill-building workshop on writing and publishing compelling op-eds on Africa &mdash; plus the program's first-ever pitch competition. Three seasoned editors offered practical guidance on framing, sourcing, and submitting to major outlets.</p>
-      <div class="session-meta">
-        <div class="meta-row">
-          <div class="meta-label">Led by</div>
-          <div class="meta-value">Gabrielle Posner &middot; Adia Armstrong</div>
-        </div>
-        <div class="meta-row">
-          <div class="meta-label">Featured</div>
-          <div class="meta-value">Adva Saldinger <span class="role">&mdash; Devex</span><br>Nick Danforth <span class="role">&mdash; Foreign Policy</span><br>Yinka Adegoke <span class="role">&mdash; Semafor</span></div>
-        </div>
-      </div>
-    </div>
-  </article>
-
-  <!-- MARCH 2026 ALUMNI MIXER -->
-  <article class="session reverse" id="mar26-mixer">
-    <div class="session-img">
-      <img src="events-photos/mar-2026-mixer.jpg" alt="2026 APA Alumni Networking Event" />
-      <div class="session-badge">Annual alumni event</div>
-    </div>
-    <div class="session-content">
-      <div class="session-date">March 11, 2026</div>
-      <h2>The 2nd annual APA Alumni Networking Event.</h2>
-      <p>An evening bringing together the current cohort and alumni from every year since 2019 &mdash; a celebration of the community that has grown around the program and a chance to renew the connections that anchor a career in Africa policy.</p>
-      <div class="session-meta">
-        <div class="meta-row">
-          <div class="meta-label">Format</div>
-          <div class="meta-value">Reception &amp; networking <span class="role">&mdash; Washington, DC</span></div>
-        </div>
-      </div>
-    </div>
-  </article>
-
-  <!-- MARCH 2026 -->
-  <article class="session" id="mar26">
-    <div class="session-img">
-      <img src="events-photos/mar-2026.jpg" alt="March 2026 APA session on energy financing" />
-    </div>
-    <div class="session-content">
-      <div class="session-date">March 2026</div>
-      <h2>Financing energy infrastructure in Africa.</h2>
-      <p>An interactive group discussion and panel on the challenges and opportunities of financing energy projects across the continent &mdash; covering blended finance, project risk, and the role of multilateral and private capital.</p>
-      <div class="session-meta">
-        <div class="meta-row">
-          <div class="meta-label">Led by</div>
-          <div class="meta-value">Piper O'Keefe &middot; Meron Tesfaye</div>
-        </div>
-        <div class="meta-row">
-          <div class="meta-label">Featured</div>
-          <div class="meta-value">Jeffrey Haeni <span class="role">&mdash; Senior Energy &amp; Infrastructure Evaluation Officer, World Bank</span><br>Natalie Tsukano <span class="role">&mdash; Senior Analyst, K&amp;M Advisors (APA cohort member)</span></div>
-        </div>
-      </div>
-    </div>
-  </article>
-
-  <!-- FEBRUARY 2026 -->
-  <article class="session" id="feb26">
-    <div class="session-img">
-      <img src="events-photos/feb-2026.jpg" alt="February 2026 APA session on urban planning" />
-    </div>
-    <div class="session-content">
-      <div class="session-date">February 2026</div>
-      <h2>Urban planning and development in African cities.</h2>
-      <p>Introductory remarks on urban expansion in Africa, followed by a hands-on workshop using urban-planning scenarios drawn from several African cities. Members worked in small groups to apply planning frameworks to real-world tradeoffs.</p>
-      <div class="session-meta">
-        <div class="meta-row">
-          <div class="meta-label">Led by</div>
-          <div class="meta-value">Victoria Avis &middot; Jeffrey Mason</div>
-        </div>
-        <div class="meta-row">
-          <div class="meta-label">Featured</div>
-          <div class="meta-value">Chandan Deuskar <span class="role">&mdash; Urban Specialist, World Bank</span></div>
-        </div>
-      </div>
-    </div>
-  </article>
-
-  <!-- JANUARY 2026 -->
-  <article class="session reverse" id="jan26">
-    <div class="session-img">
-      <img src="events-photos/jan-2026.jpg" alt="January 2026 APA session on intelligence and military policy" />
-    </div>
-    <div class="session-content">
-      <div class="session-date">January 2026</div>
-      <h2>U.S. intelligence and military policy in Africa.</h2>
-      <p>An off-the-record discussion on the U.S. intelligence community's analytic and policy work on Africa, followed by an interactive group simulation that asked members to navigate a fast-moving policy crisis in real time.</p>
-      <div class="session-meta">
-        <div class="meta-row">
-          <div class="meta-label">Led by</div>
-          <div class="meta-value">Ashliyn Burgos &middot; Caleb Diamond</div>
-        </div>
-      </div>
-    </div>
-  </article>
-
-  <!-- DECEMBER 2025 -->
-  <article class="session" id="dec25">
-    <div class="session-img">
-      <img src="events-photos/dec-2025.jpg" alt="December 2025 APA session on democratic elections" />
-    </div>
-    <div class="session-content">
-      <div class="session-date">December 2025</div>
-      <h2>Democratic elections in sub-Saharan Africa.</h2>
-      <p>A conversation on the future of democratic elections across sub-Saharan Africa &mdash; opening with the view from civil society, then a wider discussion on the U.S. role in supporting credible elections on the continent.</p>
-      <div class="session-meta">
-        <div class="meta-row">
-          <div class="meta-label">Led by</div>
-          <div class="meta-value">Max Bone &middot; Miriam Frost &middot; Emily Hardman Rodgers</div>
-        </div>
-        <div class="meta-row">
-          <div class="meta-label">Featured</div>
-          <div class="meta-value">Marr Nyan <span class="role">&mdash; Gambia Participates</span><br>Dr. Joseph Sany <span class="role">&mdash; United States Institute of Peace</span></div>
-        </div>
-      </div>
-    </div>
-  </article>
-
-  <!-- NOVEMBER 2025 -->
-  <article class="session reverse" id="nov25">
-    <div class="session-img">
-      <img src="events-photos/nov-2025.jpg" alt="November 2025 APA session on U.S. global health policy" />
-      <div class="session-badge">First member-led session</div>
-    </div>
-    <div class="session-content">
-      <div class="session-date">November 2025</div>
-      <h2>The future of U.S. global health policy.</h2>
-      <p>The first member-led session of the 2025&ndash;26 cycle: a dynamic panel discussion on the future of U.S. global health policy at a moment of significant change in how the United States funds, structures, and prioritizes global health work.</p>
-      <div class="session-meta">
-        <div class="meta-row">
-          <div class="meta-label">Led by</div>
-          <div class="meta-value">Betha Igbinosun &middot; Spencer Knoll</div>
-        </div>
-        <div class="meta-row">
-          <div class="meta-label">Featured</div>
-          <div class="meta-value">Ramona Godbole <span class="role">&mdash; Former Deputy Director for Global Health Policy, Planning, and Programs, USAID</span><br>Stephanie Psaki <span class="role">&mdash; Former Coordinator for Global Health Security, White House National Security Council</span></div>
-        </div>
-      </div>
-    </div>
-  </article>
-
-  <!-- SEPTEMBER 2025 -->
-  <article class="session" id="sep25">
-    <div class="session-img">
-      <img src="events-photos/sep-2025.jpg" alt="September 2025 APA welcome session" />
-      <div class="session-badge">Cohort kickoff</div>
-    </div>
-    <div class="session-content">
-      <div class="session-date">September 2025</div>
-      <h2>Welcome to the 2025&ndash;26 cohort.</h2>
-      <p>The opening session of the program year &mdash; introductions, an overview of the year ahead, and the first round of conversations that turn 23 new members into a cohort.</p>
-    </div>
-  </article>
+<details class="archive-year">
+    <summary>
+      2020&ndash;21 Program Year
+      <span class="year-meta">Details coming soon</span>
+    </summary>
+    <div class="archive-placeholder">Session details to be added.</div>
+  </details>
 
 </section>
 
-<!-- UPCOMING / NEWSLETTER -->
 <section class="upcoming">
   <div class="upcoming-card">
     <div>
-      <h3>Get notified about the <em>2026&ndash;27 program</em>.</h3>
+      <h3>Get notified about the 2026&ndash;27 program.</h3>
       <p>Applications for the next cohort open over the summer. Drop us a line to be the first to know when applications go live.</p>
     </div>
     <a href="mailto:info@africapolicyaccelerator.org?subject=APA%202026-27%20interest">Get on the list &nbsp;&rarr;</a>
@@ -464,7 +363,7 @@
           <li><a href="index.html#about">About</a></li>
           <li><a href="board.html">Leadership Council</a></li>
           <li><a href="alumni.html">Alumni</a></li>
-          <li><a href="events.html">Events</a></li>
+          <li><a href="events.html">Sessions</a></li>
           <li><a href="news.html">News</a></li>
           <li><a href="insights.html">Insights</a></li>
         </ul>
