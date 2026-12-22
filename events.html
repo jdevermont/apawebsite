@@ -195,18 +195,19 @@
   .archive-year[open] > summary::after { transform: rotate(45deg); }
   .archive-year .year-meta { font-family: var(--mono); font-size: 11px; color: var(--muted); letter-spacing: 0.14em; text-transform: uppercase; font-weight: 500; margin-left: auto; margin-right: 16px; }
   .archive-sessions { padding: 0 0 20px; display: flex; flex-direction: column; gap: 2px; }
-  .archive-session { display: grid; grid-template-columns: 72px 130px 1fr; gap: 20px; align-items: center; padding: 10px 0; border-top: 1px solid rgba(10,31,61,0.06); }
-  .archive-session-thumb { width: 72px; height: 72px; border-radius: 8px; overflow: hidden; background: var(--sand); }
+  .archive-session { display: grid; grid-template-columns: 120px 1fr; gap: 24px; align-items: start; padding: 16px 0; border-top: 1px solid rgba(10,31,61,0.06); }
+  .archive-session-thumb { width: 120px; height: 120px; border-radius: 10px; overflow: hidden; background: var(--sand); }
   .archive-session-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
-  .archive-session-date { font-family: var(--mono); font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); font-weight: 500; }
-  .archive-session-title { font-size: 14px; color: var(--ink); line-height: 1.4; }
+  .archive-session-body { display: flex; flex-direction: column; gap: 6px; }
+  .archive-session-date { font-family: var(--mono); font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); font-weight: 500; }
+  .archive-session-title { font-family: 'Fraunces', serif; font-size: 17px; font-weight: 700; color: var(--ink); line-height: 1.25; margin: 0; }
+  .archive-session-desc { font-size: 14px; color: var(--muted); line-height: 1.5; margin: 0; max-width: 680px; }
   .archive-placeholder { padding: 16px 0; font-size: 14px; color: var(--muted); font-style: italic; }
   @media (max-width: 700px) {
     .current-year, .archive { padding-left: 20px; padding-right: 20px; }
     .current-year-card { padding: 24px 24px; }
-    .archive-session { grid-template-columns: 72px 1fr; gap: 14px; row-gap: 6px; }
-    .archive-session-date { grid-column: 2; }
-    .archive-session-title { grid-column: 2; }
+    .archive-session { grid-template-columns: 90px 1fr; gap: 14px; padding: 12px 0; }
+    .archive-session-thumb { width: 90px; height: 90px; }
   }
 
 
@@ -251,9 +252,9 @@
 
 <section class="current-year">
   <div class="current-year-card">
-    <div class="current-year-tag">2026&ndash;27 Program Year</div>
+    <div class="current-year-tag">2027 Program Year</div>
     <h2>Coming soon.</h2>
-    <p>Programming for the 2026&ndash;27 cohort will be announced as it is scheduled. Check back for updates, or email <a href="mailto:info@africapolicyaccelerator.org" style="color:var(--paper);text-decoration:underline;">info@africapolicyaccelerator.org</a> to join the mailing list.</p>
+    <p>Programming for the 2027 cohort will be announced as it is scheduled. Check back for updates, or email <a href="mailto:info@africapolicyaccelerator.org" style="color:var(--paper);text-decoration:underline;">info@africapolicyaccelerator.org</a> to join the mailing list.</p>
   </div>
 </section>
 
@@ -270,53 +271,83 @@
     <div class="archive-sessions">
       <div class="archive-session">
         <div class="archive-session-thumb"><img src="events-photos/may-2026-amb.jpg" alt="" loading="lazy" /></div>
-        <div class="archive-session-date">May 2026</div>
-        <div class="archive-session-title">U.S.&ndash;Africa diplomatic relations, featuring Rwandan Ambassador Mathilde Mukantabana.</div>
+        <div class="archive-session-body">
+          <div class="archive-session-date">May 2026</div>
+          <h3 class="archive-session-title">U.S.&ndash;Africa diplomatic relations, featuring Rwandan Ambassador Mathilde Mukantabana.</h3>
+          <p class="archive-session-desc">A conversation with Her Excellency Mathilde Mukantabana, Ambassador of the Republic of Rwanda, on U.S.&ndash;Rwanda relations and development across the continent.</p>
+        </div>
       </div>
       <div class="archive-session">
         <div class="archive-session-thumb"><img src="events-photos/may-2026.jpg" alt="" loading="lazy" /></div>
-        <div class="archive-session-date">May 2026</div>
-        <div class="archive-session-title">Private sector engagement in Africa.</div>
+        <div class="archive-session-body">
+          <div class="archive-session-date">May 2026</div>
+          <h3 class="archive-session-title">Private sector engagement in Africa.</h3>
+          <p class="archive-session-desc">A conversation with two senior global-policy leaders on private-sector engagement and the business case for sustained corporate presence on the continent.</p>
+        </div>
       </div>
       <div class="archive-session">
         <div class="archive-session-thumb"><img src="events-photos/apr-2026.jpg" alt="" loading="lazy" /></div>
-        <div class="archive-session-date">Apr 2026</div>
-        <div class="archive-session-title">Writing about Africa: the op-ed pitch.</div>
+        <div class="archive-session-body">
+          <div class="archive-session-date">Apr 2026</div>
+          <h3 class="archive-session-title">Writing about Africa: the op-ed pitch.</h3>
+          <p class="archive-session-desc">A workshop and the program’s first pitch competition. Three editors on framing, sourcing, and submitting Africa op-eds.</p>
+        </div>
       </div>
       <div class="archive-session">
         <div class="archive-session-thumb"><img src="events-photos/mar-2026-mixer.jpg" alt="" loading="lazy" /></div>
-        <div class="archive-session-date">Mar 11, 2026</div>
-        <div class="archive-session-title">The 2nd annual APA Alumni Networking Event.</div>
+        <div class="archive-session-body">
+          <div class="archive-session-date">Mar 11, 2026</div>
+          <h3 class="archive-session-title">The 2nd annual APA Alumni Networking Event.</h3>
+          <p class="archive-session-desc">An evening bringing together the current cohort and alumni from every year since 2019.</p>
+        </div>
       </div>
       <div class="archive-session">
         <div class="archive-session-thumb"><img src="events-photos/mar-2026.jpg" alt="" loading="lazy" /></div>
-        <div class="archive-session-date">Mar 2026</div>
-        <div class="archive-session-title">Financing energy infrastructure in Africa.</div>
+        <div class="archive-session-body">
+          <div class="archive-session-date">Mar 2026</div>
+          <h3 class="archive-session-title">Financing energy infrastructure in Africa.</h3>
+          <p class="archive-session-desc">A panel on financing energy projects across the continent — blended finance, project risk, and the role of multilateral and private capital.</p>
+        </div>
       </div>
       <div class="archive-session">
         <div class="archive-session-thumb"><img src="events-photos/feb-2026.jpg" alt="" loading="lazy" /></div>
-        <div class="archive-session-date">Feb 2026</div>
-        <div class="archive-session-title">Urban planning and development in African cities.</div>
+        <div class="archive-session-body">
+          <div class="archive-session-date">Feb 2026</div>
+          <h3 class="archive-session-title">Urban planning and development in African cities.</h3>
+          <p class="archive-session-desc">Introductory remarks followed by a hands-on workshop using urban-planning scenarios drawn from several African cities.</p>
+        </div>
       </div>
       <div class="archive-session">
         <div class="archive-session-thumb"><img src="events-photos/jan-2026.jpg" alt="" loading="lazy" /></div>
-        <div class="archive-session-date">Jan 2026</div>
-        <div class="archive-session-title">U.S. intelligence and military policy in Africa.</div>
+        <div class="archive-session-body">
+          <div class="archive-session-date">Jan 2026</div>
+          <h3 class="archive-session-title">U.S. intelligence and military policy in Africa.</h3>
+          <p class="archive-session-desc">An off-the-record discussion on the U.S. intelligence community’s analytic and policy work on Africa, followed by a policy crisis simulation.</p>
+        </div>
       </div>
       <div class="archive-session">
         <div class="archive-session-thumb"><img src="events-photos/dec-2025.jpg" alt="" loading="lazy" /></div>
-        <div class="archive-session-date">Dec 2025</div>
-        <div class="archive-session-title">Democratic elections in sub-Saharan Africa.</div>
+        <div class="archive-session-body">
+          <div class="archive-session-date">Dec 2025</div>
+          <h3 class="archive-session-title">Democratic elections in sub-Saharan Africa.</h3>
+          <p class="archive-session-desc">A conversation on the future of democratic elections across sub-Saharan Africa and the U.S. role in supporting credible elections on the continent.</p>
+        </div>
       </div>
       <div class="archive-session">
         <div class="archive-session-thumb"><img src="events-photos/nov-2025.jpg" alt="" loading="lazy" /></div>
-        <div class="archive-session-date">Nov 2025</div>
-        <div class="archive-session-title">The future of U.S. global health policy.</div>
+        <div class="archive-session-body">
+          <div class="archive-session-date">Nov 2025</div>
+          <h3 class="archive-session-title">The future of U.S. global health policy.</h3>
+          <p class="archive-session-desc">The first member-led session of the year — a panel on the future of U.S. global health policy at a moment of significant change.</p>
+        </div>
       </div>
       <div class="archive-session">
         <div class="archive-session-thumb"><img src="events-photos/sep-2025.jpg" alt="" loading="lazy" /></div>
-        <div class="archive-session-date">Sep 2025</div>
-        <div class="archive-session-title">Welcome to the 2025&ndash;26 cohort.</div>
+        <div class="archive-session-body">
+          <div class="archive-session-date">Sep 2025</div>
+          <h3 class="archive-session-title">Welcome to the 2025&ndash;26 cohort.</h3>
+          <p class="archive-session-desc">The opening session of the program year — introductions, an overview of the year ahead, and the first conversations that turned 24 members into a cohort.</p>
+        </div>
       </div>
     </div>
   </details>
@@ -326,10 +357,10 @@
 <section class="upcoming">
   <div class="upcoming-card">
     <div>
-      <h3>Get notified about the 2026&ndash;27 program.</h3>
+      <h3>Get notified about the 2027 program.</h3>
       <p>Applications for the next cohort open over the summer. Drop us a line to be the first to know when applications go live.</p>
     </div>
-    <a href="mailto:info@africapolicyaccelerator.org?subject=APA%202026-27%20interest">Get on the list &nbsp;&rarr;</a>
+    <a href="mailto:info@africapolicyaccelerator.org?subject=APA%202027%20interest">Get on the list &nbsp;&rarr;</a>
   </div>
 </section>
 
@@ -404,7 +435,7 @@
     <button class="modal-close" onclick="closeApplyModal()" aria-label="Close">&times;</button>
     <div class="modal-eyebrow">Apply to the APA</div>
     <h3 id="applyModalTitle">Applications are not open yet.</h3>
-    <p>Please check back soon for details on the 2026&ndash;27 cohort application process.</p>
+    <p>Please check back soon for details on the 2027 cohort application process.</p>
     <button class="modal-ok" onclick="closeApplyModal()">Got it</button>
   </div>
 </div>
