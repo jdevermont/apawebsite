@@ -6,7 +6,7 @@
 <title>Insights &middot; Africa Policy Accelerator</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,700;9..144,900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,700;9..144,900&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
 <link rel="icon" type="image/x-icon" href="favicon.ico">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="favicon-192x192.png">
@@ -14,17 +14,18 @@
 
 <style>
   :root {
-    --ink: #1a1a1a;
-    --paper: #fbf8f3;
-    --sand: #f1ead9;
-    --accent: #c8332b;
-    --accent-dark: #8f1f1a;
-    --ochre: #d99441;
-    --teal: #2f5d62;
-    --muted: #6b6258;
-    --border: rgba(26,26,26,0.12);
-    --shadow: 0 24px 60px -20px rgba(26,26,26,0.25);
+    --ink: #0a1f3d;              /* Carnegie deep navy */
+    --paper: #ffffff;            /* Clean white */
+    --sand: #f4f6f8;             /* Cool light gray */
+    --accent: #4fbfae;           /* Carnegie teal */
+    --accent-dark: #2d8d7f;      /* Hover teal */
+    --ochre: #c9e4f2;            /* Carnegie sky blue for chips */
+    --teal: #4fbfae;             /* Alias */
+    --muted: #5a6373;            /* Cool slate */
+    --border: rgba(10,31,61,0.12);
+    --shadow: 0 24px 60px -20px rgba(10,31,61,0.18);
   }
+  :root { --mono: 'JetBrains Mono', 'Space Mono', 'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace; }
   * { box-sizing: border-box; }
   html { scroll-behavior: smooth; }
   body { margin: 0; font-family: 'Inter', system-ui, -apple-system, sans-serif; background: var(--paper); color: var(--ink); line-height: 1.55; -webkit-font-smoothing: antialiased; }
@@ -142,6 +143,33 @@
   .modal-card p { color: var(--muted); font-size: 16px; margin: 0 0 26px; }
   .modal-card .modal-ok { background: var(--ink); color: var(--paper); border: 0; padding: 12px 28px; border-radius: 999px; font-weight: 600; font-size: 14px; cursor: pointer; font-family: inherit; transition: background 0.2s; }
   .modal-card .modal-ok:hover { background: var(--accent); }
+
+
+  /* Carnegie-style small-caps section labels */
+  .brand-text .small,
+  .page-hero .crumb,
+  .section-tag,
+  .step-num,
+  .stat .label,
+  .footer h4,
+  .cohort-nav-label,
+  .ph-stat .label,
+  .board-role,
+  .founder-tag,
+  .founder-role,
+  .item-date,
+  .nav-links a,
+  .session-badge,
+  .session-date,
+  .meta-label { font-family: var(--mono); font-weight: 500; letter-spacing: 0.14em; }
+
+  .section-tag { display: inline-block; padding-bottom: 8px; border-bottom: 2px solid var(--accent); }
+
+  /* Buttons: teal pill CTAs */
+  .nav-links a.cta { background: var(--accent); color: white; border-radius: 999px; padding: 10px 22px; }
+  .nav-links a.cta:hover { background: var(--accent-dark); }
+  .btn-primary { background: var(--accent); color: white; }
+  .btn-primary:hover { background: var(--accent-dark); }
 
 </style>
 </head>
