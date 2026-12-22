@@ -66,10 +66,7 @@
   /* ITEMS */
   .items { max-width: 960px; margin: 0 auto; padding: 32px 32px 48px; display: flex; flex-direction: column; gap: 24px; }
   .item { display: grid; grid-template-columns: 180px 1fr; gap: 28px; align-items: center; padding: 20px 0; border-bottom: 1px solid var(--border); }
-  .item.reverse { grid-template-columns: 180px 1fr; }
-  .item.reverse .item-img { order: 2; }
-  .item.reverse .item-content { order: 1; }
-  .item-img { position: relative; aspect-ratio: 1 / 1; background: var(--sand); border-radius: 10px; overflow: hidden; }
+  .item-img { position: relative; width: 180px; height: 180px; aspect-ratio: 1 / 1; background: var(--sand); border-radius: 10px; overflow: hidden; flex-shrink: 0; }
   .item-img img { width: 100%; height: 100%; object-fit: cover; }
   .item-img .outlet { position: absolute; bottom: 8px; left: 8px; right: 8px; background: var(--paper); color: var(--ink); padding: 6px 10px; border-radius: 6px; font-family: 'Fraunces', serif; font-weight: 900; font-size: 11px; letter-spacing: -0.01em; line-height: 1.1; box-shadow: 0 4px 10px rgba(0,0,0,0.12); display: flex; align-items: center; gap: 6px; }
   .item-img .outlet .dot { width: 7px; height: 7px; border-radius: 50%; background: var(--accent); flex-shrink: 0; }
@@ -122,10 +119,8 @@
     .page-hero { padding: 40px 20px 28px; }
     .section-tag { padding: 0 20px; margin-top: 24px; }
     .items { padding: 20px 20px 40px; gap: 16px; }
-    .item, .item.reverse { grid-template-columns: 1fr; gap: 24px; }
-    .item.reverse .item-img { order: 1; }
-    .item.reverse .item-content { order: 2; }
-    .item-img { aspect-ratio: 1 / 1; max-width: 320px; margin: 0 auto; }
+    .item { grid-template-columns: 1fr; gap: 16px; }
+        .item-img { aspect-ratio: 1 / 1; max-width: 320px; margin: 0 auto; }
     .upcoming { padding: 0 20px 40px; }
     .upcoming-card { grid-template-columns: 1fr; padding: 36px 24px; gap: 24px; }
     .footer { padding: 48px 20px 24px; }
@@ -236,7 +231,7 @@
   </article>
 
   <!-- IGBINOSUN / LANCET -->
-  <article class="item reverse">
+  <article class="item">
     <div class="item-img">
       <img src="alumni-photos/betha-igbinosun.jpg" alt="Betha Igbinosun" />
       <div class="outlet lancet"><span class="dot"></span>The Lancet</div>
